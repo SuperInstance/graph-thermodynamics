@@ -1,0 +1,8 @@
+[package]
+name = "graph-thermodynamics"
+version = "0.1.0"
+edition = "2021"
+description = "Thermodynamic properties of graphs: temperature, entropy, free energy, Ising model, phase transitions"
+license = "MIT"
+
+[dependencies]
